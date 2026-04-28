@@ -1,0 +1,7 @@
+{
+    "id": 101,
+    "Name":"ayushka",
+    "isActive": true,
+    "languagepro":["english","hindi","spanish"],
+    "techstack" : {"primary":""}
+}
